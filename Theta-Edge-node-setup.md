@@ -2,7 +2,7 @@
 
 If you want to run the edge node with command lines (e.g. on Linux), you can try the the docker image we provide. The initial version of the docker image supports elite edge node TFuel staking, and incorporates the CLI version of edgecast. Other features such as edge compute and storage will be added later.
 
-To run the edge node with docker, first make sure docker is installed. 
+To run the edge node with docker, first make sure docker is [installed](https://docs.docker.com/get-docker/). 
 ```
 # Update repos
 sudo apt-get update && sudo apt-get upgrade
@@ -17,7 +17,7 @@ sudo usermod -aG docker ${USER}
 sudo reboot now
 ```
 
-As the docker image is not compiled for ARM architectures, the QEMU is used in this case. Now, we should indicate the target platform. For this purpose, we use dbhi/qus
+As the docker image is not compiled for ARM architectures, the QEMU is used in this case. Now, we should indicate the target platform. For this purpose, we use [dbhi/qus](https://github.com/dbhi/qus):
 
 ```
 docker run --rm --privileged aptman/qus -s -- -p x86_64
