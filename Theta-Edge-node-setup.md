@@ -17,7 +17,7 @@ sudo usermod -aG docker ${USER}
 sudo reboot now
 ```
 
-As the docker image is not compiled for ARM architectures, the QEMU is used in this case. Now, we should indicate the target platform. For this purpose, we use [dbhi/qus](https://github.com/dbhi/qus):
+As the docker image is not compiled for ARM architectures, QEMU is used in this case. Now, we should indicate the target platform. For this purpose, we use [dbhi/qus](https://github.com/dbhi/qus):
 
 ```
 docker run --rm --privileged aptman/qus -s -- -p x86_64
